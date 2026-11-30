@@ -1,0 +1,6 @@
+{
+  "name": "HT Lokal",
+  "description": "Aplikasi handy-talkie Android untuk komunikasi suara real-time antar pengguna pada jaringan lokal yang sama.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

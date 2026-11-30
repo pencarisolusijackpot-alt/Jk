@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">HT Lokal</string>
+    <string name="nav_radio">Radio</string>
+    <string name="nav_peers">Anggota</string>
+    <string name="nav_settings">Pengaturan</string>
+    <string name="mic_permission_title">Izin Mikrofon Diperlukan</string>
+    <string name="mic_permission_desc">HT Lokal membutuhkan akses mikrofon untuk mengirim suara real-time ke pengguna lain di jaringan Wi-Fi yang sama.</string>
+    <string name="mic_permission_grant">Izinkan Mikrofon</string>
+    <string name="ptt_hold_hint">TAHAN UNTUK BICARA</string>
+    <string name="ptt_transmitting">MENGIRIM SUARA…</string>
+    <string name="ptt_receiving">MENERIMA SINYAL…</string>
+    <string name="ptt_loopback">UJI AUDIO LOKAL</string>
+    <string name="ptt_latch_label">Kunci PTT</string>
+    <string name="action_call">Panggil</string>
+    <string name="action_monitor">Monitor</string>
+    <string name="action_speaker">Speaker</string>
+    <string name="action_earpiece">Earpiece</string>
+    <string name="action_vox">VOX</string>
+    <string name="no_peers_title">Belum ada perangkat terdeteksi</string>
+    <string name="no_peers_desc">Pastikan perangkat lain terhubung ke Wi-Fi atau hotspot yang sama dan membuka HT Lokal. Anda juga dapat menambahkan IP secara manual.</string>
+</resources>
